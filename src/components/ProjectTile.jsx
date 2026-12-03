@@ -20,6 +20,7 @@ import {
 function ProjectIcon({ project, size = 18 }) {
   const props = { size };
   switch (project.id) {
+    case 17: return <UsersIcon {...props} />;
     case 16: return <CalendarIcon {...props} />;
     case 15: return <BlueprintIcon {...props} />;
     case 13: return <MapIcon {...props} />;
@@ -44,7 +45,7 @@ export default function ProjectTile({ project, index = 0, compact = false, home 
   const className = home ? "project-row project-row--home" : compact ? "project-row project-row--compact" : "project-row project-row--featured";
 
   return (
-    <article className={className}>
+    <article className={`${className}${project.status === "ARCHIVED" ? " project-row--archived" : ""}`}>
       <Link href={`/work/${project.slug}`} className="project-row-link" aria-label={`View ${project.displayTitle}`}>
         <span className="project-glyph" aria-hidden="true"><ProjectIcon project={project} size={home ? 19 : 18} /></span>
         <div className="project-row-copy">

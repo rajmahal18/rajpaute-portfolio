@@ -1,5 +1,88 @@
 export const projects = [
   {
+    id: 17,
+    portfolioGroups: ["rverse"],
+    projectPriority: 7,
+    featured: true,
+    featuredOrder: 0,
+    status: "LIVE",
+    title: "PickleRVerse",
+    workType: "Sports operations and player analytics",
+    role: "Software engineer / full-stack developer",
+    currentStatus: "Live in production",
+    problemSolved:
+      "Connects open-play rotations, court assignments, match results, and player records so organizers can run sessions without maintaining separate queues and spreadsheets.",
+    stackSummary: "Next.js, React, TypeScript, Tailwind CSS",
+    tags: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+    description:
+      "A production pickleball platform for open-play operations and player analytics. It connects configurable doubles matchmaking, live multi-court queues, match recording, player profiles, rankings, and participation rewards.",
+    link: "https://rverse.cotabatopickleball.com/",
+    screenshot: "/picklerverse-home.jpg",
+    screenshots: [
+      "/picklerverse-home.jpg",
+      "/picklerverse-profile.jpg",
+      "/picklerverse-session.jpg",
+      "/picklerverse-matches.jpg",
+      "/picklerverse-leaderboards.jpg",
+      "/picklerverse-rewards.jpg",
+    ],
+    screenshotCaptions: [
+      "Public homepage and club records",
+      "Player profile, career record, and recent sessions",
+      "Completed open-play session and standings",
+      "Match history and outcome probabilities",
+      "Competitive player rankings",
+      "Participation rewards and milestone progress",
+    ],
+    heroCaption:
+      "The public PickleRVerse homepage connects open plays, match results, and player records. Screenshots show the production application.",
+    realWorld: {
+      usedIn: "Community pickleball sessions in Cotabato City, Philippines",
+      usedBy: "Players, club organizers, and open-play facilitators",
+      usageContext:
+        "Used for real sessions involving dozens of players across multiple courts, with hundreds of historical matches. Completed games become persistent player records rather than disappearing when a session ends.",
+    },
+    proofLine: "Production open-play sessions, multi-court rotation, and historical player records",
+    caseStudy: {
+      problem:
+        "Handwritten scores, manual rotations, informal matchmaking, and separate spreadsheets become difficult to coordinate as more players join across multiple courts. Organizers need fair participation during a session and reliable player records afterward.",
+      constraints: [
+        "Balance competitive match quality with fair access to court time",
+        "Keep player queues and court assignments usable on phones during live sessions",
+        "Keep session results connected to long-term player statistics",
+      ],
+      solution:
+        "I built PickleRVerse around the open-play session: participants enter a queue, matchmaking assigns doubles games to courts, and completed results feed player histories and competitive standings. Configurable rotation modes let organizers adapt the session to their players.",
+      highlights: [
+        "Open-play sessions with multiple courts, participant management, and event RSVP information",
+        "Mix, Balanced, and Winners–Losers matchmaking modes for different rotation needs",
+        "Live court assignments, player queues, and upcoming match visibility",
+        "Match recording connected to player profiles, win–loss records, and partner/opponent history",
+        "Player ratings, competitive leaderboards, and historical performance comparisons",
+        "Winning-streak, race-to-wins, loyalty, and milestone reward tracking",
+      ],
+      technicalImplementation: [
+        "Built the player and organizer interface with Next.js, React, TypeScript, and Tailwind CSS.",
+        "Designed configurable doubles matchmaking around player strength, participation fairness, and court availability.",
+        "Connected players, sessions, matches, partners, opponents, rankings, and rewards through a relational data model.",
+        "Used completed match records as the basis for career statistics, partner/opponent analysis, and competitive standings.",
+        "Compared rating approaches against baseline models using historical matches, Brier score, and logarithmic loss, including experiments with recent-performance weighting.",
+      ],
+      challengesAndDecisions: [
+        "Matchmaking must account for participation fairness as well as competitive balance; the strongest pairing is not always the right next game for the queue.",
+        "Configurable rotation modes support varied player combinations, balanced games, and outcome-based rotations without forcing every session into one policy.",
+        "Live operations and historical analytics share match records so session activity can support longer-term performance analysis.",
+        "Rating experiments are evaluated against historical match outcomes, using probability-error metrics rather than relying on leaderboard appearance alone.",
+      ],
+      outcome:
+        "PickleRVerse supports real community sessions with multi-court matchmaking and hundreds of recorded matches. Organizers can coordinate play while players retain match histories, competitive records, and participation progress between events.",
+      links: {
+        live: "https://rverse.cotabatopickleball.com/",
+        repo: "#",
+      },
+    },
+  },
+  {
     id: 15,
     portfolioGroups: ["rverse"],
     projectPriority: 6,
@@ -185,7 +268,7 @@ export const projects = [
     portfolioGroups: ["client"],
     projectPriority: 6,
     featured: true,
-    featuredOrder: 0,
+    featuredOrder: 1,
     status: "IN_USE",
     title: "MPW Dink & Dash 2026",
     workType: "Production Event Platform",
@@ -364,13 +447,12 @@ export const projects = [
     id: 13,
     portfolioGroups: ["rverse"],
     projectPriority: 5,
-    featured: true,
-    featuredOrder: 3,
-    status: "LIVE",
+    featured: false,
+    status: "ARCHIVED",
     title: "Cotabato Pickleball",
     workType: "Personal Product",
     role: "Product owner and full-stack developer",
-    currentStatus: "Production",
+    currentStatus: "Archived",
     problemSolved:
       "Centralizes fragmented local court information so players can find venues, compare details, and use each court's actual booking channel.",
     stackSummary: "Next.js, React, TypeScript, Prisma, PostgreSQL, n8n, Leaflet, OpenStreetMap",
@@ -389,7 +471,7 @@ export const projects = [
       "Node.js",
     ],
     description:
-      "Production court-discovery platform for the Cotabato pickleball community, with 46 listed courts, searchable map/list views, venue details, booking-channel handoffs, live availability integrations for participating venues, owner verification context, and discovery-to-booking intent analytics.",
+      "Archived court-discovery platform for the Cotabato pickleball community, built around 46 listed courts, searchable map/list views, venue details, booking-channel handoffs, availability integrations, and discovery-to-booking intent analytics.",
     link: "https://cotabatopickleball.com",
     screenshot: "/cbo-pickleball.png",
     screenshots: ["/cbo-pickleball.png"],
@@ -444,7 +526,7 @@ export const projects = [
         "The long-term SaaS direction is native scheduling and booking infrastructure for interested courts, but the public portfolio copy keeps that as product direction rather than claiming it as implemented.",
       ],
       outcome:
-        "Cotabato Pickleball is a live local platform rather than a tutorial directory. It combines product research, a real 46-court dataset, geospatial discovery, production deployment, booking-channel aggregation, early availability automation through n8n, analytics, and an operational path toward owner-verified listings and future court-owner tools.",
+        "Cotabato Pickleball combined a 46-court dataset, geospatial discovery, booking-channel aggregation, availability automation through n8n, and booking-intent analytics. The project is now archived; this case study preserves the work on local court discovery.",
       whatIdImproveNext: [
         "Replace placeholder images with current production screenshots after a visual pass",
         "Continue owner verification and court data cleanup",
@@ -531,7 +613,7 @@ export const projects = [
       "Tracks where a document is, who handled it, what office it was routed to, and what movement happened over time.",
     stackSummary: "PHP, MySQL, JavaScript, HTML, CSS",
     featured: true,
-    featuredOrder: 1,
+    featuredOrder: 2,
     title: "Ministry of Public Works Regional Office Document Tracking System",
     tags: ["PHP", "MySQL", "JavaScript", "HTML", "CSS"],
     description:
@@ -1089,7 +1171,7 @@ export const projects = [
     visibility: "Private",
     status: "IN_PROGRESS",
     featured: true,
-    featuredOrder: 2,
+    featuredOrder: 3,
     title: "Office of the Chief Minister Clinic EMR and Inventory System",
     workType: "Client Project",
     role: "Full-stack developer",
@@ -1100,7 +1182,7 @@ export const projects = [
     tags: ["Next.js", "React", "TypeScript", "Prisma", "PostgreSQL", "Tailwind CSS"],
     description:
       "Clinic records and inventory system for managing patient records, consultations, medicine stock, dispensing activity, and operational reports.",
-    link: "#",
+    link: "https://ocmtheclinic.barmm.gov.ph/",
     screenshot: "/ocm-theclinic.png",
     heroCaption:
       "Private clinic system connecting patient records, consultations, medicine inventory, dispensing activity, and operational reporting in one workflow.",
@@ -1147,7 +1229,7 @@ export const projects = [
         "Refine stock-alert thresholds and medicine-expiry workflows",
       ],
       links: {
-        live: "#",
+        live: "https://ocmtheclinic.barmm.gov.ph/",
         repo: "#",
       },
     },

@@ -12,12 +12,14 @@ The homepage shows exactly four selected projects. Everything else belongs on `/
 
 ## 3. Selected-work order is fixed
 
-1. Cotabato Pickleball
+1. PickleRVerse
 2. MPW Dink & Dash 2026
 3. MPW Document Tracking System
 4. OCM The Clinic EMR and Inventory System
 
 Do not reorder these unless explicitly requested.
+
+Cotabato Pickleball remains archived under `More work`, with its original case-study route preserved. PickleRVerse is a separate project, not a rename of the court directory.
 
 ## 4. Pure black and white
 

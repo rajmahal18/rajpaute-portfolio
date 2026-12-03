@@ -195,6 +195,15 @@ See `AGENTS.md`, `DESIGN_SYSTEM.md`, and `PHASE_3.md` for the current design con
 - Reworked the gray aura into independently moving flame contours/rising energy strokes and changed the radial light wipe to grow from a body-scale source circle with subtle origin rings.
 
 
+## PickleRVerse selected-work update — December 3, 2026
+
+- Added PickleRVerse as a separate case study at `/work/picklerverse`, linked to `https://rverse.cotabatopickleball.com/`.
+- Selected work is now PickleRVerse, MPW Dink & Dash 2026, MPW Document Tracking System, and OCM The Clinic EMR and Inventory System. Cotabato Pickleball is archived under More work; its ID, slug, screenshots, and route are preserved.
+- Captured six actual public production screens: homepage, Raj's profile, completed session, matches, leaderboards, and rewards. No admin screens or generated product mockups were used.
+- Verified public player records, completed sessions, match history, outcome probabilities, rankings, and reward progress through the production pages. Production usage supports qualitative references to hundreds of matches and multi-court sessions involving dozens of players; exact totals are not embedded in portfolio copy.
+- Matchmaking modes, relational modeling, rating experiments, and the stated Next.js/React/TypeScript/Tailwind stack come from the owner's supplied brief. The available local RPickleball and CourtFlow checkouts could not be established as the deployed PickleRVerse source, so their database, ORM, authentication, and permission details were not transferred to this case study.
+- No suitable public aggregate metrics endpoint was found during public browsing. The portfolio uses durable qualitative usage copy and static screenshots, without depending on PickleRVerse availability to render.
+
 ## Portfolio conversion pass — recruiter speed + proof
 
 - Moved `Selected work` directly below the hero and placed Mental Math after the four primary projects so operational proof appears before the personal interaction.

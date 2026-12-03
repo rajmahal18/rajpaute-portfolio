@@ -856,6 +856,15 @@ figure { margin: 0; }
   .project-row h3,
   .project-row--home h3 { font-size: clamp(18px, 5.2vw, 22px); line-height: 1.12; }
   .project-row-status { display: none; }
+  .project-row--archived .project-row-link { row-gap: 4px; }
+  .project-row--archived .project-row-status {
+    display: block;
+    grid-column: 2;
+    grid-row: 2;
+    padding-left: 26px;
+    font-size: 12px;
+  }
+  .project-row--archived .project-row-arrow { grid-row: 1; }
   .project-row-arrow { grid-column: 3; }
   .project-row--compact .project-row-link { min-height: 60px; }
   .project-row--compact h3 { font-size: clamp(17px, 4.8vw, 20px); line-height: 1.14; }

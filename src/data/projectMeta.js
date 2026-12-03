@@ -1,6 +1,6 @@
 import { projects } from "./projects.js";
 
-export const FEATURED_PROJECT_IDS = [14, 2, 11, 13];
+export const FEATURED_PROJECT_IDS = [17, 14, 2, 11];
 
 const overrides = {
   13: {
@@ -22,6 +22,7 @@ const overrides = {
 };
 
 const statusLabels = {
+  ARCHIVED: "Archived",
   LIVE: "Live",
   LIVE_REBUILT: "Live",
   DEPLOYED_INTERNAL: "In use",

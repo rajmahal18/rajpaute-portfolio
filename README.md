@@ -32,7 +32,8 @@ npm run preview
 
 - Pure black-and-white visual system; dark mode simply swaps foreground/background roles.
 - No content modals. Meaningful content and project exploration use normal routes/pages.
-- The homepage shows only the four most relevant projects, in this order: MPW Dink & Dash 2026, MPW Document Tracking System, OCM The Clinic EMR and Inventory System, Cotabato Pickleball.
+- The homepage shows exactly four selected projects, in this order: PickleRVerse, MPW Dink & Dash 2026, MPW Document Tracking System, OCM The Clinic EMR and Inventory System.
+- Cotabato Pickleball is archived under **More work**, with its original case-study route preserved. PickleRVerse has a separate case study and production link.
 - RVerse Blueprint is intentionally kept out of the homepage Top 4 and appears first under **More work** on `/work`; RVerse Booking is also kept out of the Top 4 and follows it in the archive.
 - Project cards show the project name without explanatory subtitles. Details are revealed on the project page.
 - Home prioritizes proof before personality: Selected work appears directly after the hero; Mental Math follows the selected-project evidence.

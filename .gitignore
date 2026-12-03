@@ -32,3 +32,6 @@ dist-ssr
 .env.*
 !.env.example
 .dev.vars
+
+# Local browser verification artifacts
+.tmp/
