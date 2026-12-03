@@ -1,6 +1,6 @@
 import { projects } from "./projects.js";
 
-export const FEATURED_PROJECT_IDS = [17, 14, 2, 11];
+export const FEATURED_PROJECT_IDS = [11, 2, 14, 17];
 
 const overrides = {
   13: {

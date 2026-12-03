@@ -12,10 +12,10 @@ The homepage shows exactly four selected projects. Everything else belongs on `/
 
 ## 3. Selected-work order is fixed
 
-1. PickleRVerse
-2. MPW Dink & Dash 2026
-3. MPW Document Tracking System
-4. OCM The Clinic EMR and Inventory System
+1. OCM The Clinic EMR and Inventory System
+2. MPW Document Tracking System
+3. MPW Dink & Dash 2026
+4. PickleRVerse
 
 Do not reorder these unless explicitly requested.
 
