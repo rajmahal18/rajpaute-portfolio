@@ -305,7 +305,17 @@ figure { margin: 0; }
   display: grid;
   grid-template-columns: 26px minmax(0, 1fr);
   gap: 8px;
+  row-gap: 5px;
   align-items: baseline;
+}
+
+.project-row-url {
+  grid-column: 2;
+  min-width: 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
 }
 
 .project-index {

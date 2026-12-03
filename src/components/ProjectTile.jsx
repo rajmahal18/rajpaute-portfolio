@@ -40,8 +40,24 @@ function ProjectIcon({ project, size = 18 }) {
   }
 }
 
+function projectUrlLabel(project) {
+  const destinations = [project.link, project.caseStudy?.links?.live];
+  for (const destination of destinations) {
+    try {
+      const url = new URL(destination);
+      if (url.protocol === "https:" || url.protocol === "http:") {
+        return `${url.hostname.replace(/^www\./, "")}${url.pathname.replace(/\/+$/, "")}`;
+      }
+    } catch {
+      // Projects without a public URL do not need a subtitle.
+    }
+  }
+  return null;
+}
+
 export default function ProjectTile({ project, index = 0, compact = false, home = false }) {
   const number = String(index + 1).padStart(2, "0");
+  const urlLabel = projectUrlLabel(project);
   const className = home ? "project-row project-row--home" : compact ? "project-row project-row--compact" : "project-row project-row--featured";
 
   return (
@@ -51,6 +67,7 @@ export default function ProjectTile({ project, index = 0, compact = false, home 
         <div className="project-row-copy">
           <span className="project-index" aria-hidden="true">{number}</span>
           <h3>{project.displayTitle}</h3>
+          {urlLabel && <span className="project-row-url">{urlLabel}</span>}
         </div>
         {!home && <span className="project-row-status">{project.statusLabel}</span>}
         <span className="project-row-arrow" aria-hidden="true"><ArrowRightIcon size={15} /></span>

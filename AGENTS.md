@@ -39,6 +39,8 @@ If an element naturally represents something explorable, make its meaningful are
 
 On listing/homepage tiles, use the actual catchy project name only. Do not attach explanatory subtitles such as `Tournament Operations Platform` underneath the title. The project page is where the visitor discovers the role, stack, problem, implementation, and outcome.
 
+A small, muted public URL subtitle is explicitly allowed below project names on Home and Work. Omit the protocol and trailing slash, and omit the subtitle when no public URL exists. Keep the whole row linked to the case study.
+
 ## 8. Pages, not modals
 
 Project details, screenshots, work archive, About, and Contact are routes/pages. Do not introduce quick-view modals, case-study modals, gallery modals, or modal navigation. A modal is acceptable only for a true confirmation interaction, which this portfolio currently does not need.
